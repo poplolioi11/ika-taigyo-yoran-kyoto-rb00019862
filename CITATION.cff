@@ -10,7 +10,7 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "version": "0.1.0",
+  "version": "0.1.1",
   "date-released": "2026-12-01",
   "repository-code": "https://github.com/poplolioi11/ika-taigyo-yoran-kyoto-rb00019862",
   "url": "https://github.com/poplolioi11/ika-taigyo-yoran-kyoto-rb00019862",
@@ -46,5 +46,5 @@
     "藏府診脉異考",
     "History of clinical classification"
   ],
-  "doi": "10.5281/zenodo.24710987"
+  "doi": "10.5281/zenodo.24711476"
 }

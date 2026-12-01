@@ -2,8 +2,8 @@
   "title": "醫家大業要覽（Ika taigyō yōran）京都大學附屬圖書館藏本 RB00019862",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24710987",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24711476",
+  "version": "0.1.1",
   "historical_author": "古林正禎",
   "historical_editor": null,
   "publication_date": "2026-12-01",
@@ -94173,14 +94173,9 @@
             {
               "id": "L02",
               "kind": "diagram",
-              "text": "竇叔權",
+              "text": "王叔和",
               "marks": [],
-              "uncertainties": [
-                {
-                  "after": null,
-                  "reason": "書眉小框中間小字約辨為「叔」；下文為脉經卷二。"
-                }
-              ]
+              "uncertainties": []
             },
             {
               "id": "L03",

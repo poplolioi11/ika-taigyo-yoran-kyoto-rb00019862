@@ -11,3 +11,9 @@
 The third volume carries a separate opening title while the column headers continue the main title. The repeat photograph p0047 is linked to p0046. The 1705 colophon appears at p0085.
 
 [館方目錄](https://rmda.kulib.kyoto-u.ac.jp/item/rb00019862) · [IIIF 1](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00019862/manifest.json)
+
+## v0.1.1 訂正
+
+影幅 [p0075](https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00019862/canvas/p75) 的左面上欄圖署 `p0075-L02`，依原圖將「竇叔權」訂正為「王叔和」。前版為 [DOI 10.5281/zenodo.24710987](https://doi.org/10.5281/zenodo.24710987)及 [GitHub v0.1.0](https://github.com/poplolioi11/ika-taigyo-yoran-kyoto-rb00019862/releases/tag/v0.1.0)。
+
+On canvas p0075, the left-hand diagram caption at p0075-L02 now reads 王叔和 (Wang Shuhe), superseding 竇叔權 in v0.1.0.
